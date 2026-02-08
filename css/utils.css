@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Spray+Paint&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --main-bg-color: #12ee2c;
+    --font2: 'Roboto', sans-serif;
+    --font1: 'Rubik Spray Paint', cursive;
+}
+.center{
+    text-align: center;
+    margin-top: 100px;
+
+}
+
+
+.font1 {
+    font-family: var(--font1);
+}
+
+.font2 {
+    font-family: var(--font2);
+}
+
+.max-width-1 {
+    max-width: 80vw;
+}
+
+.max-width-2 {
+    max-width: 80vw;
+}
+
+.m-auto {
+    margin: auto;
+}
+
+.btn {
+    padding: 10px 20px;
+    padding-top: 11px;
+    background-color: var(--main-bg-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #17b229dd;
+}
+
+.form-input {
+    padding: 0px 5px;
+    padding-top: 3px;
+    font-size: 16px;
+    border: 2px solid #120e0e;
+    border-radius: 4px;
+    margin: 0 13px;
+    font-family: var(--font1);
+}
